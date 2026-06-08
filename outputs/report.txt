@@ -1,0 +1,4 @@
+MISSED TASKS:
+['Task A', 'Task B', 'Task E']
+
+TOTAL PROFIT: 320
